@@ -168,7 +168,7 @@ importers:
     dependencies:
       '@convex-dev/workpool':
         specifier: ^0.4.14
-        version: 0.4.14(convex-helpers@0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5))(convex@1.46.0(react@19.3.0))(react@19.3.0)
+        version: 0.4.14(convex-helpers@0.1.132(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5))(convex@1.46.0(react@19.3.0))(react@19.3.0)
     devDependencies:
       '@changesets/cli':
         specifier: 3.0.3
@@ -189,8 +189,8 @@ importers:
         specifier: 1.46.0
         version: 1.46.0(react@19.3.0)
       convex-helpers:
-        specifier: 0.1.128
-        version: 0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
+        specifier: 0.1.132
+        version: 0.1.132(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       convex-test:
         specifier: 0.0.61
         version: 0.0.61(convex@1.46.0(react@19.3.0))
@@ -1449,8 +1449,8 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
-  convex-helpers@0.1.128:
-    resolution: {integrity: sha512-5n7uKsJrYnnybvuSAWgDQ9d5Avqk4CzFsJ22SXow4tHmVxSUH6qiJCeomWWxcLSfN9t9jpKIXNJiGJrjddS4ng==}
+  convex-helpers@0.1.132:
+    resolution: {integrity: sha512-h5VZET4cGo7/gN0fkJCD8udIo7Eeks75XsiVyL09H+wK47KAEg1g0JthMYaUERyUfcIjXz9CYZZnipN1dkGPWQ==}
     hasBin: true
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
@@ -2284,11 +2284,11 @@ snapshots:
       - supports-color
       - typescript
 
-  '@convex-dev/workpool@0.4.14(convex-helpers@0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5))(convex@1.46.0(react@19.3.0))(react@19.3.0)':
+  '@convex-dev/workpool@0.4.14(convex-helpers@0.1.132(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5))(convex@1.46.0(react@19.3.0))(react@19.3.0)':
     dependencies:
       '@convex-dev/batch-worker': 0.2.2(convex@1.46.0(react@19.3.0))(react@19.3.0)
       convex: 1.46.0(react@19.3.0)
-      convex-helpers: 0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
+      convex-helpers: 0.1.132(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
     transitivePeerDependencies:
       - react
 
@@ -2981,7 +2981,7 @@ snapshots:
 
   chai@6.3.0: {}
 
-  convex-helpers@0.1.128(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5):
+  convex-helpers@0.1.132(@typescript/typescript6@6.0.2)(convex@1.46.0(react@19.3.0))(react@19.3.0)(zod@4.6.5):
     dependencies:
       convex: 1.46.0(react@19.3.0)
     optionalDependencies:

@@ -106,7 +106,7 @@
     "@typescript/native": "npm:typescript@7.0.2",
     "@vitest/coverage-v8": "5.0.3",
     "convex": "1.46.0",
-    "convex-helpers": "0.1.128",
+    "convex-helpers": "0.1.132",
     "convex-test": "0.0.61",
     "knip": "6.41.0",
     "oxfmt": "0.72.0",
